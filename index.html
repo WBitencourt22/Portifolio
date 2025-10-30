@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Interativo</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        
+        .hero-section {
+            background-color: #f8f9fa; 
+            padding-top: 56px; 
+            overflow: hidden; 
+        }
+        .portfolio-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            cursor: pointer;
+        }
+        .portfolio-card:hover {
+            transform: scale(1.03); 
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2) !important;
+        }
+        .accordion-item {
+            border: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            margin-bottom: 10px;
+        }
+        
+        
+        .navbar-nav .nav-link {
+           
+            transition: color 0.3s ease-in-out, text-shadow 0.3s ease-in-out; 
+        }
+
+        .navbar-nav .nav-link:hover {
+           
+            color: var(--bs-primary) !important; 
+            text-shadow: 0 0 5px rgba(25, 135, 84, 0.5); 
+        }
+
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#main-navbar" data-bs-offset="56">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow" id="main-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Meu Portifólio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre"><i class="bi bi-person-fill me-1"></i>Sobre Mim</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experiencia"><i class="bi bi-briefcase-fill"></i></i>Experiência</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projetos"><i  class="bi bi-pass"></i></i>Projetos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato"><i class="bi bi-envelope-fill me-1"></i>Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="sobre" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 col-md-12 text-center mb-4 mb-lg-0">
+                    <img src="toji-fushiguro-25735963-290720240045.jpg"style="max-width: 50%;"class="img-fluid rounded-circle shadow-lg border border-5 border-white" alt="Foto de Perfil">
+                </div>
+                <div class="col-lg-7 col-md-12">
+                    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <span class="badge bg-primary mb-2">Desenvolvedor Web</span>
+                                <h1 class="display-5 fw-bold text-primary">Eu crio experiências digitais.</h1>
+                                <p class="lead">Transformo ideias em sites rápidos e responsivos usando a força do Bootstrap.</p>
+                            </div>
+                            <div class="carousel-item">
+                                <span class="badge bg-success mb-2">Foco em Performance</span>
+                                <h1 class="display-5 fw-bold">Design Responsivo Garantido.</h1>
+                                <p class="lead">Cada projeto é otimizado para mobile, garantindo acessibilidade e alta performance em qualquer tela.</p>
+                            </div>
+                            <div class="carousel-item">
+                                <span class="badge bg-warning text-dark mb-2">Sempre Aprendendo</span>
+                                <h1 class="display-5 fw-bold">Tecnologias de Ponta.</h1>
+                                <p class="lead">Especialista em Bootstrap 5, me mantenho atualizado com as últimas tendências de Front-end.</p>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Anterior</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Próximo</span>
+                        </button>
+                    </div>
+
+                    <a href="#projetos" class="btn btn-primary btn-lg mt-3 me-2 shadow-sm"><i class="bi bi-eye-fill"></i> Ver Portfólio</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experiencia" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Minha Jornada Profissional</h2>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="accordion" id="accordionExperiencia">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                    <i class="bi bi-building me-3 text-primary"></i> Desenvolvedor Front-end Junior (2025 - Atual)
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExperiencia">
+                                <div class="accordion-body">
+                                    <p class="fw-bold">Empresa XYZ</p>
+                                    <p>Liderança no desenvolvimento e manutenção de interfaces de clientes B2B. Implementei o Bootstrap 5 para padronizar e agilizar o desenvolvimento de novos módulos.</p>
+                                    <p class="text-muted">Principais Entregas: Redução de 40% no tempo de carregamento da página principal; Criação de um Design System baseado em componentes Bootstrap.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    <i class="bi bi-gear-fill me-3 text-success"></i> Nível de Habilidade (Front-end)
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExperiencia">
+                                <div class="accordion-body">
+                                    <h6>HTML/CSS/Bootstrap <i class="bi bi-patch-check-fill text-primary" data-bs-toggle="tooltip" data-bs-title="Alto Nível de Domínio"></i></h6>
+                                    <div class="progress mb-3" role="progressbar" style="height: 25px;">
+                                        <div class="progress-bar bg-info" style="width: 95%">95%</div>
+                                    </div>
+                                    <h6>JavaScript (Frameworks)</h6>
+                                    <div class="progress mb-3" role="progressbar" style="height: 25px;">
+                                        <div class="progress-bar bg-warning text-dark" style="width: 80%">80%</div>
+                                    </div>
+                                    <h6>Git/GitHub (Controle de Versão)</h6>
+                                    <div class="progress" role="progressbar" style="height: 25px;">
+                                        <div class="progress-bar bg-danger" style="width: 90%">90%</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    <i class="bi bi-award-fill me-3 text-warning"></i> Certificações e Cursos
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExperiencia">
+                                <div class="accordion-body">
+                                    <p>Certificado em UI/UX Design (Curso Xpto, 2023).</p>
+                                    <p>Especialização em Performance Web (Plataforma Y, 2024).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Destaques do Meu Portfólio</h2>
+            
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                
+                <div class="col">
+                    <div class="card h-100 shadow portfolio-card" data-bs-toggle="modal" data-bs-target="#projectModal1">
+                        <img src="img4.jpg" class="card-img-top" alt="Imagem do Projeto E-commerce B2C">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">Projeto E-commerce B2C</h5>
+                            <p class="card-text text-truncate">Sistema de loja virtual completo com carrinho e checkout.</p>
+                        </div>
+                        <div class="card-footer">
+                            <span class="badge bg-primary me-1" data-bs-toggle="tooltip" data-bs-title="Interface Responsiva">Bootstrap</span>
+                            <span class="badge bg-warning text-dark me-1" data-bs-toggle="tooltip" data-bs-title="Lógica de Carrinho">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow portfolio-card" data-bs-toggle="modal" data-bs-target="#projectModal2">
+                        <img src="img2.jpg" class="card-img-top" alt="Imagem do Dashboard Administrativo">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">Dashboard Administrativo</h5>
+                            <p class="card-text text-truncate">Painel de controle com gráficos e relatórios dinâmicos.</p>
+                        </div>
+                        <div class="card-footer">
+                            <span class="badge bg-success me-1" data-bs-toggle="tooltip" data-bs-title="Back-end">Node.js</span>
+                            <span class="badge bg-secondary me-1" data-bs-toggle="tooltip" data-bs-title="Visualização de Dados">Chart.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow portfolio-card" data-bs-toggle="modal" data-bs-target="#projectModal3">
+                        <img src="img3.jpg" class="card-img-top" alt="Imagem da Landing Page Otimizada">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">Landing Page Otimizada</h5>
+                            <p class="card-text text-truncate">Página de alta conversão para serviço SaaS.</p>
+                        </div>
+                        <div class="card-footer">
+                            <span class="badge bg-primary me-1" data-bs-toggle="tooltip" data-bs-title="Estrutura e Estilo">Bootstrap</span>
+                            <span class="badge bg-info me-1" data-bs-toggle="tooltip" data-bs-title="Pré-processador CSS">SASS</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4 fw-bold">Vamos Colaborar?</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-6 col-md-8">
+                    <form class="p-4 border rounded shadow">
+                        <div class="mb-3">
+                            <label for="nome" class="form-label fw-bold">Nome</label>
+                            <input type="text" class="form-control" id="nome" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-bold">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label fw-bold">Mensagem</label>
+                            <textarea class="form-control" id="mensagem" rows="5" required></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg"><i class="bi bi-send-fill me-2"></i> Enviar Mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row text-center text-md-start">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <p class="mb-0">&copy; 2025 Portifólio. Todos os direitos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white mx-2 fs-4" data-bs-toggle="tooltip" data-bs-title="Meu LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="text-white mx-2 fs-4" data-bs-toggle="tooltip" data-bs-title="Meu GitHub"><i class="bi bi-github"></i></a>
+                    <a href="#" class="text-white mx-2 fs-4" data-bs-toggle="tooltip" data-bs-title="Meu Perfil X/Twitter"><i class="bi bi-twitter-x"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="projectModal1" tabindex="-1" aria-labelledby="projectModal1Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="projectModal1Label">Detalhes: Projeto E-commerce B2C</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://picsum.photos/800/400?random=11" class="img-fluid rounded mb-3" alt="Mockup do Projeto E-commerce B2C">
+                    <p>Este projeto foi desenvolvido com foco em performance e uma experiência de compra fluida. Utilizamos o sistema de grid do Bootstrap para garantir que o layout funcionasse perfeitamente em dispositivos móveis e desktops.</p>
+                    <h6>Características Principais:</h6>
+                    <ul>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Design 100% responsivo (Mobile First).</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Integração com API de Pagamentos.</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Filtros de produtos dinâmicos em JavaScript.</li>
+                    </ul>
+                    <hr>
+                    <p class="fw-bold">Tecnologias: <span class="badge bg-info">Bootstrap</span> <span class="badge bg-dark">JavaScript</span> <span class="badge bg-secondary">HTML5</span></p>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn btn-success" target="_blank"><i class="bi bi-box-arrow-up-right me-1"></i> Ver Online</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="projectModal2" tabindex="-1" aria-labelledby="projectModal2Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="projectModal2Label">Detalhes: Dashboard Administrativo</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://picsum.photos/800/400?random=12" class="img-fluid rounded mb-3" alt="Mockup do Dashboard Administrativo">
+                    <p>Este Dashboard foi criado para ser o centro de controle de uma aplicação de grande escala. Utilizamos componentes como Cards, List Groups e o sistema de Grid do Bootstrap para construir um layout de administração limpo e intuitivo.</p>
+                    <hr>
+                    <p class="fw-bold">Tecnologias: <span class="badge bg-info">Bootstrap</span> <span class="badge bg-dark">Node.js</span> <span class="badge bg-success">Chart.js</span></p>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn btn-success" target="_blank"><i class="bi bi-box-arrow-up-right me-1"></i> Ver Online</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal fade" id="projectModal3" tabindex="-1" aria-labelledby="projectModal3Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="projectModal3Label">Detalhes: Landing Page Otimizada</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://picsum.photos/800/400?random=13" class="img-fluid rounded mb-3" alt="Mockup da Landing Page Otimizada">
+                    <p>Uma Landing Page desenvolvida com foco em SEO e velocidade de carregamento, usando as classes de utilidade do Bootstrap para espaçamento e tipografia, garantindo um design de alta qualidade sem depender de muito CSS customizado.</p>
+                    <hr>
+                    <p class="fw-bold">Tecnologias: <span class="badge bg-info">Bootstrap</span> <span class="badge bg-secondary">SASS</span> <span class="badge bg-dark">HTML5</span></p>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn btn-success" target="_blank"><i class="bi bi-box-arrow-up-right me-1"></i> Ver Online</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <script>
+        
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+          return new bootstrap.Tooltip(tooltipTriggerEl)
+        })
+
+        
+        var myCarousel = document.querySelector('#heroCarousel')
+        var carousel = new bootstrap.Carousel(myCarousel, {
+          interval: 5000,
+          wrap: true 
+        })
+    </script>
+</body>
+</html>
